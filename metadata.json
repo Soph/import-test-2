@@ -1,0 +1,24 @@
+{
+  "cli_version": "0.8.1-nightly.202607070718.4dfccb38a.0.20260707131027-08ccce5f6619",
+  "checkpoint_id": "03fbbefab298",
+  "strategy": "import",
+  "checkpoints_count": 1,
+  "files_touched": null,
+  "sessions": [
+    {
+      "metadata": "/0/metadata.json",
+      "transcript": "/0/full.jsonl",
+      "compact_transcript": "/0/transcript.jsonl",
+      "content_hash": "/0/content_hash.txt",
+      "prompt": "/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 7540,
+    "cache_creation_tokens": 10092,
+    "cache_read_tokens": 68643,
+    "output_tokens": 386,
+    "api_call_count": 3
+  },
+  "imported": true
+}
