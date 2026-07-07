@@ -1,0 +1,1 @@
+can you make the returned number a random color in the ruby script
